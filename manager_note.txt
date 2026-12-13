@@ -1,0 +1,12 @@
+To: Data Team Manager
+Subject: Job-board application findings (July–September 2026)
+
+Referral had the highest overall hire rate, at 10.7 hires per 100 applications. The strongest source differed by role: search led for Data and Finance, email for Software, referral for Design and Marketing, and college for Operations. Some groups are small, so these results need caution.
+
+Applicants who completed all four steps were shortlisted 48.4% of the time, compared with 9.3% for applicants who completed fewer steps. This is a 39.1 percentage-point difference. It shows a strong relationship, but does not prove that completing the steps caused shortlisting.
+
+For paid roles, the median first-reply time was 3 days, compared with 7 days for unpaid roles. No reply was recorded for 13.1% of paid applications and 29.6% of unpaid applications.
+
+For next month, I recommend reviewing the response process for unpaid roles and setting a clear reply-time target for employers. I would also keep tracking source performance by role rather than moving all promotion budget to one source.
+
+The data has limitations: 15 applications have no source and 236 have no recorded reply time. A blank may mean no reply had arrived by the extract date, not a final non-response. Six duplicate application IDs were removed. The dataset is fictional and covers only three months, so these results are an initial signal rather than a long-term conclusion.
